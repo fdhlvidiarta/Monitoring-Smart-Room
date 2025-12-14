@@ -1,4 +1,4 @@
-package com.example.monitoring_room
+package com.example.monitoring_iot
 
 import io.flutter.embedding.android.FlutterActivity
 
